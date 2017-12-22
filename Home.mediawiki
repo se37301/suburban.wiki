@@ -1,0 +1,8 @@
+Welcome to the suburban wiki!
+The Suburban documentation is always up to date within the most recent Archimate model.
+A first iteration and outputs in PDF + PNG format is available at the
+Suburban Documentation folder:
+
+(https://github.com/se37301/suburban/tree/master/Docs/PDFs)
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Suburban</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/se37301/suburban" property="cc:attributionName" rel="cc:attributionURL">Tommy Hägvall</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/se37301/suburban" rel="dct:source">https://github.com/se37301/suburban</a>.<br />Permissions beyond the scope of this license may be available at <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/se37301/suburban" rel="cc:morePermissions">https://github.com/se37301/suburban</a>
